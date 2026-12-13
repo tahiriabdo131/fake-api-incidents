@@ -1,0 +1,31 @@
+{
+  "schema": {
+    "$ref": "#/components/schemas/searchCrisisResponse"
+  },
+  "success": true,
+  "message": "Crises found",
+  "crises": [
+    {
+      "Id": "a1BXXXXXXXXXXXX",
+      "name": "Fuite d'eau Rue Victor Hugo",
+      "Commune": "commune 1",
+      "Voie": "Rue Victor Hugo",
+      "EmailDescription": "Fuite d'eau",
+      "SMSDescription": "Fuite d'canalisation",
+      "status": "Ili_In_Progress",
+      "DateDeDiffusion": "2024-06-23T12:00:00Z",
+      "DateDeFin": "2024-06-24T12:00:00Z"
+    },
+    {
+      "Id": "a1BYYYYYYYYYYYY",
+      "name": "Rupture de canalisation",
+      "Commune": "commune 1",
+      "Voie": "Boulevard National",
+      "EmailDescription": "Rupture de canalisation",
+      "SMSDescription": "Rupture d'eau",
+      "status": "Ili_In_Progress",
+      "DateDeDiffusion": "2024-06-23T12:00:00Z",
+      "DateDeFin": "2024-06-24T12:00:00Z"
+    }
+  ]
+}

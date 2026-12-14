@@ -7,8 +7,10 @@
   "crises": [
     {
       "Id": "a1BXXXXXXXXXXXX",
+      "codeInsee": "12345",
       "name": "Fuite d'eau Rue Victor Hugo",
       "Commune": "commune 1",
+      "reason": "Casse canalisation / réseau",
       "Voie": "Rue Victor Hugo",
       "EmailDescription": "Fuite d'eau",
       "SMSDescription": "Fuite d'canalisation",
@@ -18,8 +20,10 @@
     },
     {
       "Id": "a1BYYYYYYYYYYYY",
+      "codeInsee": "12345",
       "name": "Rupture de canalisation",
       "Commune": "commune 1",
+      "reason": "Casse canalisation / réseau",
       "Voie": "Boulevard National",
       "EmailDescription": "Rupture de canalisation",
       "SMSDescription": "Rupture d'eau",

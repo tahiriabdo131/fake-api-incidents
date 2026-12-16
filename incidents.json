@@ -29,7 +29,20 @@
       "SMSDescription": "Rupture d'eau",
       "status": "Ili_In_Progress",
       "DateDeDiffusion": "2026-12-13T12:00:00Z",
-      "DateDeFin": "2026-12-16T12:00:00Z"
+      "DateDeFin": "2026-12-18T12:00:00Z"
+    },
+    {
+      "Id": "a1BZZZZZZZZ",
+      "codeInsee": "92063",
+      "name": "Rupture de canalisation",
+      "Commune": "commune 1",
+      "reason": "Casse canalisation / réseau",
+      "Voie": "Boulevard National",
+      "EmailDescription": "Rupture de canalisation",
+      "SMSDescription": "Rupture d'eau",
+      "status": "Ili_Resolved",
+      "DateDeDiffusion": "2026-12-13T12:00:00Z",
+      "DateDeFin": "2026-12-17T12:00:00Z"
     }
   ]
 }

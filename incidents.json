@@ -7,7 +7,7 @@
   "crises": [
     {
       "Id": "a1BXXXXXXXXXXXX",
-      "codeInsee": "60463",
+      "codeInsee": "92063",
       "name": "Fuite d'eau Rue Victor Hugo",
       "Commune": "commune 1",
       "reason": "Casse canalisation / réseau",
@@ -20,7 +20,7 @@
     },
     {
       "Id": "a1BYYYYYYYYYYYY",
-      "codeInsee": "62140",
+      "codeInsee": "92063",
       "name": "Rupture de canalisation",
       "Commune": "commune 1",
       "reason": "Casse canalisation / réseau",
